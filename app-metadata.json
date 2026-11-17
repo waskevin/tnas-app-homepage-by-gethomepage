@@ -1,0 +1,13 @@
+{
+  "name": "Homepage by gethomepage",
+  "source": "https://github.com/gethomepage/homepage",
+  "docker_image": "gethomepage/homepage:feature-arcane-v3",
+  "version": "feature-arcane-v3",
+  "repository": "https://github.com/waskevin/tnas-app-homepage-by-gethomepage",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "description": "Homepage by gethomepage container application prepared for TerraMaster TOS",
+  "submission_status": "not_submitted"
+}
