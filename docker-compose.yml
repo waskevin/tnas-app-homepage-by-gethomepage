@@ -1,9 +1,6 @@
 services:
   homepage-by-gethomepage:
-    image: 
-gethomepage/homepage
-:
-feature-arcane-v3
+    image: gethomepage/homepage:feature-arcane-v3
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
