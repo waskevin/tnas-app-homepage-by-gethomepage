@@ -1,6 +1,11 @@
 services:
   homepage-by-gethomepage:
-    image: gethomepage/homepage:feature-arcane-v3
+    image: gethomepage/homepage:v2.8.0
     restart: unless-stopped
+    ports:
+      - "11003:3000"
+    volumes:
+      - ./config:/app/config
     environment:
       TZ: Asia/Shanghai
+      HOMEPAGE_ALLOWED_HOSTS: ${HOMEPAGE_ALLOWED_HOSTS:?set_allowed_host_and_port}
