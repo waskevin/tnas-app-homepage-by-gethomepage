@@ -45,7 +45,6 @@ docker run -d --name homepage-by-gethomepage --restart unless-stopped -e TZ=Asia
 - 上游：https://github.com/gethomepage/homepage
 - 镜像：https://hub.docker.com/r/gethomepage/homepage
 
-
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
